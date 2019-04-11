@@ -1,0 +1,47 @@
+Yews is an open-source project dedicated to provide a **deep learning framework for processing seismological** data. It provides abstract classes for deep learning tasks as well as automation tools for preparing seismic dataset.
+
+## Contents
+
+ * [News](#news)
+ * [Roadmap](#roadmap)
+ * [Acknowledging](#acknowledging)
+
+## News
+##### [April 10 2019] Workshop @ GT ML for Seismic
+We held our first internal workshop to introduce the Yews package and open for internal alpha test.
+
+## Roadmap
+### Long-term goal
+
+- Processing seismic waveform data by deep learning
+- Peripheral tools to facilitate deep learning research in seismic processing
+
+### Short-term goal
+
+- [ ] Release an alpha test version (v0.0.1) in April 2019
+- [ ] Prepare release to package managers including pip and conda (tentatively v0.0.2)
+- [ ] Release beta test vervion (tentatively v0.0.5) in August 2019
+- [ ] Release the first stable version (v0.1.0) in December 2019
+
+## Acknowledging
+
+Please support the project by acknowledging the use of it. This helps us keep it alive. If you use Yews  for work resulting in an academic publication, we would be grateful if one of the following papers is cited:
+
+- <em>Zhu, L., Peng, Z., McClellan, J., Li, C., Yao, D., Li, Z., & Fang, L.</em> (2019).<br> 
+  [Deep learning for seismic phase detection and picking in the aftershock zone of 2008 Mw7. 9 Wenchuan.](https://arxiv.org/pdf/1901.06396) <br> 
+  arXiv preprint <br> 
+  [arXiv:1901.06396](https://arxiv.org/abs/1901.06396). <br>
+
+- <em>Zhu, L., Peng, Z., & McClellan, J.</em> (2018, October). <br>
+  [Deep learning for seismic event detection of earthquake aftershocks.](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=8645360) <br>
+  In 2018 52nd Asilomar Conference on Signals, Systems, and Computers (pp. 1121-1125). IEEE. <br>
+  DOI: [10.1109/ACSSC.2018.8645360](https://ieeexplore.ieee.org/abstract/document/8645360)
+
+- <em>Zhu, L., Peng, Z., & McClellan, J. </em> (2018, June). <br> 
+  [Event Detection and Phase Picking Based on Deep Convolutional Neural Networks.](http://www.earthdoc.org/publication/publicationdetails/?publication=92440) <br>
+  In 80th EAGE Conference and Exhibition 2018. <br>
+  DOI: [10.3997/2214-4609.201801052](http://www.earthdoc.org/publication/publicationdetails/?publication=92440)
+
+- <em>Zhu, L., Li, Z., Li, C., Wang, B., Chen, Z., McClellan, J. H., & Peng, Z.</em> (2017, December). <br>
+  [Machine-Learning Inspired Seismic Phase Detection for Aftershocks of the 2008 MW7. 9 Wenchuan Earthquake.](http://adsabs.harvard.edu/abs/2017AGUFM.S41D..08Z) <br>
+  In AGU Fall Meeting Abstracts, 2017.
