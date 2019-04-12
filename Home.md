@@ -18,10 +18,17 @@ We held our first internal workshop to introduce the Yews package and open for i
 
 ### Short-term goal
 
-- [ ] Release an alpha test version (v0.0.1) in April 2019
-- [ ] Prepare release to package managers including pip and conda (tentatively v0.0.2)
-- [ ] Release beta test vervion (tentatively v0.0.5) in August 2019
+- [x] Release an alpha test version (0.0.1) in April 2019
+- [ ] Release beta test version (tentatively v0.0.5) in August 2019
 - [ ] Release the first stable version (v0.1.0) in December 2019
+
+### To-do list
+
+- [x] Prepare release to package managers including pip and conda (0.0.1)
+- [ ] Setup Travis CI and codecov 
+- [ ] Include unittest via pytest 
+- [ ] Start online documentation via sphinx
+- [ ] Get a list of feature request from EAS scholars
 
 ## Acknowledging
 
