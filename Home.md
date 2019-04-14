@@ -1,4 +1,4 @@
-Yews is an open-source project dedicated to provide a **deep learning framework for processing seismological** data. It provides abstract classes for deep learning tasks as well as automation tools for preparing seismic dataset.
+Yews is an open-source project dedicated to providing a **deep learning framework for processing seismological** data. It contains abstract classes for deep learning tasks as well as automation tools for preparing seismic dataset.
 
 ## Contents
 
@@ -10,19 +10,18 @@ Yews is an open-source project dedicated to provide a **deep learning framework 
 ##### [April 14 2019] Unit Test added
 * `yews.transforms` module is under unit test
 ##### [April 12 2019] Improvement for the GitHub repo
-* We have a [logo](https://github.com/lijunzh/yews/blob/master/logo/logo.gif) now.
-* Travis-CI and codecov have been set up
-* Test started for transform module
-* Documentation started using Sphinx
+* A [logo](https://github.com/lijunzh/yews/blob/master/logo/logo.gif) added on the top of README.md
+* Travis-CI and codecov have been set up for Linux platform
+* AppVeyor have been set up for Windows platform
 
 ##### [April 10 2019] Workshop @ GT ML for Seismic
-We held our first internal workshop to introduce the Yews package and open for internal alpha test.
+We held our first internal workshop to introduce the Yews package and open for the internal alpha test.
 
 ## Roadmap
 ### Long-term goal
 
 - Processing seismic waveform data by deep learning
-- Peripheral tools to facilitate deep learning research in seismic processing
+- Peripheral tools to facilitate research in seismic processing
 
 ### Short-term goal
 
@@ -40,7 +39,7 @@ We held our first internal workshop to introduce the Yews package and open for i
 
 ## Acknowledging
 
-Please support the project by acknowledging the use of it. This helps us keep it alive. If you use Yews  for work resulting in an academic publication, we would be grateful if one of the following papers is cited:
+Please support the project by acknowledging the use of it. The citations help us keep it alive. If you use Yews  for work resulting in an academic publication, we would be grateful if you cite one of the following papers:
 
 - <em>Zhu, L., Peng, Z., McClellan, J., Li, C., Yao, D., Li, Z., & Fang, L.</em> (2019).<br> 
   [Deep learning for seismic phase detection and picking in the aftershock zone of 2008 Mw7. 9 Wenchuan.](https://arxiv.org/pdf/1901.06396) <br> 
