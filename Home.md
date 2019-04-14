@@ -11,7 +11,7 @@ Yews is an open-source project dedicated to providing a **deep learning framewor
 * `yews.transforms` module is under unit test
 ##### [April 12 2019] Improvement for the GitHub repo
 * A [logo](https://github.com/lijunzh/yews/blob/master/logo/logo.gif) added on the top of README.md
-* Travis-CI and codecov have been set up for Linux platform
+* Travis-CI and Codecov have been set up for Linux platform
 * AppVeyor have been set up for Windows platform
 
 ##### [April 10 2019] Workshop @ GT ML for Seismic
