@@ -7,10 +7,12 @@ Yews is an open-source project dedicated to provide a **deep learning framework 
  * [Acknowledging](#acknowledging)
 
 ## News
+##### [April 14 2019] Unit Test added
+* `yews.transforms` module is under unit test
 ##### [April 12 2019] Improvement for the GitHub repo
 * We have a [logo](https://github.com/lijunzh/yews/blob/master/logo/logo.gif) now.
 * Travis-CI and codecov have been set up
-* Test written for transform module
+* Test started for transform module
 * Documentation started using Sphinx
 
 ##### [April 10 2019] Workshop @ GT ML for Seismic
@@ -32,7 +34,7 @@ We held our first internal workshop to introduce the Yews package and open for i
 
 - [x] Prepare release to package managers including pip and conda (0.0.1)
 - [x] Setup Travis CI and codecov 
-- [ ] Include unittest via pytest 
+- [x] Include unittest via pytest 
 - [ ] Online documentation via sphinx
 - [ ] Get a list of feature request from EAS scholars
 
