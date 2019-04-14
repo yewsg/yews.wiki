@@ -1,3 +1,5 @@
+![logo](https://github.com/lijunzh/yews/blob/master/logo/logo.gif)
+
 Yews is an open-source project dedicated to providing a **deep learning framework for processing seismological** data. It contains abstract classes for deep learning tasks as well as automation tools for preparing seismic dataset.
 
 ## Contents
