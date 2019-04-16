@@ -9,6 +9,8 @@ Yews is an open-source project dedicated to providing a **deep learning framewor
  * [Acknowledging](#acknowledging)
 
 ## News
+##### [April 15 2019] Documentation online
+* Documentation is now available on the custom domain at https://www.yews.info
 ##### [April 14 2019] Unit Test added
 * `yews.transforms` module is under unit test
 ##### [April 12 2019] Improvement for the GitHub repo
