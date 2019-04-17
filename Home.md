@@ -9,6 +9,9 @@ Yews is an open-source project dedicated to providing a **deep learning framewor
  * [Acknowledging](#acknowledging)
 
 ## News
+##### [April 16 2019] Redesigne datasets classes
+* Refactorize ``yews.datasets``
+* Add mem_map support to ``.npy`` datasets
 ##### [April 15 2019] Documentation online
 * Documentation is now available on the custom domain at https://www.yews.info
 ##### [April 14 2019] Unit Test added
