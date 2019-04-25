@@ -9,6 +9,9 @@ Yews is an open-source project dedicated to providing a **deep learning framewor
  * [Acknowledging](#acknowledging)
 
 ## News
+##### [April 25 2019] CPIC model on Marina dataset was trained up to 99.5% accuracy.
+* Add `yews.datasets.mariana` module
+* Training used the same setup as `examples/wenchuan.py`
 ##### [April 17 2019] Add tests
 * `yews.transforms` is covered 100%
 * `yews.datasets` is covered 100%
